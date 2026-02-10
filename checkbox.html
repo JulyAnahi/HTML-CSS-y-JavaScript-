@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .check{
+            display:flex;
+            margin: 0 auto;
+            width: 50%;
+            justify-content: space-around;
+
+        }
+        .opciones{
+            display: flex;
+            /* flex-direction: column; */
+            align-items: center;
+        }
+    </style>
+    <fieldset class="check">
+        <legend>Tipo de suscripcion</legend>
+        <div class="opciones">
+
+            <input type="checkbox" name="subs" value="noticias" id="sub1" checked>
+            <label for="sub1" > Noticias</label>
+        </div>
+        <div class="opciones">
+            <input type="checkbox" name="subs" id="sub2" value="promociones" >
+            <label for="sub2">Promociones</label>
+        </div>
+        <div class="opciones">
+            <input type="checkbox" name="subs" id="sub3" value="alertas">
+            <label for="sub3">Alertas</label></div>
+    </fieldset>
+</body>
+</html>
